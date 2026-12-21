@@ -68,6 +68,22 @@ summary.
 `No issues found.` The app module treats warnings as errors, so a single
 warning would have failed the task.
 
+## The committed tree
+
+The first commit `b11c4e7` was cloned from GitHub into an empty directory and
+verified there, because the review had found that the index of the working
+directory was not the tree that had been tested:
+
+```bash
+git clone https://github.com/mazer666/PhairCipe.git
+cd PhairCipe && ./scripts/verify.sh
+```
+
+The run ended with `verify: every gate passed`: 138 tests, 0 skipped, Android
+Lint without an issue, and a debug APK with the dataset and 843 photos. The APK
+of that run is 80,016,679 bytes; the build in the working directory is
+80,075,460 bytes.
+
 ## The artefact
 
 | Item | Value |

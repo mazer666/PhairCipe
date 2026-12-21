@@ -54,8 +54,8 @@ cd PhairCipe
 adb install app/build/outputs/apk/debug/app-debug.apk
 ```
 
-The debug APK of this repository is 80.1 MB (80,075,460 bytes); the photos are
-stored uncompressed inside it.
+The debug APK of this repository is about 80 MB (80,016,679 bytes in the last
+build from a fresh clone); the photos are stored uncompressed inside it.
 
 ## Verify
 
