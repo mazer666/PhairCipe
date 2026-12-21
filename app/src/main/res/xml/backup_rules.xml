@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  What a backup may contain (Android 11 and older): the cooking state in the
+  DataStore. The recipes are part of the app and are not backed up.
+-->
+<full-backup-content>
+    <include domain="file" path="datastore" />
+</full-backup-content>

@@ -1,0 +1,6 @@
+# The addresses that may appear in the Kotlin sources of PhairCipe.
+#
+# The app never opens a connection. This address is the base of the link that
+# the shared text and the PDF footer print, so that the reader can open the
+# recipe in the Discophery web app. Anything else fails scripts/check-privacy.sh.
+https://mazer666.github.io/discophery/#rezept/

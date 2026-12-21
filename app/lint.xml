@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The lint exceptions of the app module. Every entry names the reason; an
+  exception without a reason is not allowed.
+
+  ObsoleteSdkInt, folder mipmap-anydpi-v26
+    Lint asks for mipmap-anydpi, because minSdk is 26. AAPT2 does not accept
+    an <adaptive-icon> outside a v26 folder: the resource disappears and the
+    link step fails with "resource mipmap/ic_launcher not found". The folder
+    stays, and the exception is limited to this one path.
+-->
+<lint>
+    <issue id="ObsoleteSdkInt">
+        <ignore path="src/main/res/mipmap-anydpi-v26" />
+    </issue>
+</lint>

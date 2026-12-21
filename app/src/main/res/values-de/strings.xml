@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Die Oberflächentexte von PhairCipe, Deutsch. Die Sammlungs- und Tag-Namen
+  des Datensatzes stehen nicht hier, sondern in :core (RecipeVocabulary) — sie
+  gehören zu den Rezeptdaten, nicht zur Sprache der Oberfläche.
+-->
+<resources>
+    <string name="app_name">PhairCipe</string>
+
+    <!-- Startseite -->
+    <string name="home_title">Rezepte</string>
+    <string name="daily_title">Rezept des Tages</string>
+    <string name="daily_reroll">Neu würfeln</string>
+    <string name="search_label">Rezepte durchsuchen</string>
+    <string name="search_clear">Suche leeren</string>
+    <string name="collection_all">Alle</string>
+    <string name="region_all">Alle Regionen</string>
+    <string name="category_all">Alle Kategorien</string>
+    <string name="sort_category">Nach Kategorie</string>
+    <string name="sort_title">Nach Titel</string>
+    <string name="tag_mode_any">Beliebig</string>
+    <string name="tag_mode_all">Alle Tags</string>
+    <string name="tag_mode_description">Umschalten, wie die gewählten Tags zusammenwirken</string>
+    <string name="filter_reset">Filter zurücksetzen</string>
+    <string name="list_empty_title">Kein Rezept passt zu diesem Filter</string>
+    <string name="list_empty_action">Filter zurücksetzen</string>
+    <string name="photo_of">Foto zu %1$s</string>
+    <string name="photo_ai">KI-generiertes Foto</string>
+
+    <!-- Laden und Fehler -->
+    <string name="loading">Rezepte werden geladen…</string>
+    <string name="load_failed">Die Rezepte konnten nicht geladen werden.</string>
+    <string name="retry">Erneut versuchen</string>
+
+    <!-- Detail -->
+    <string name="back_to_list">Zurück zur Liste</string>
+    <string name="back_to_recipe">Zurück zu %1$s</string>
+    <string name="detail_servings">Portionen</string>
+    <string name="servings_minus">Eine Portion weniger</string>
+    <string name="servings_plus">Eine Portion mehr</string>
+    <string name="servings_reset">Standard: %1$s</string>
+    <string name="servings_estimated">Portionenzahl geschätzt.</string>
+    <string name="servings_approx">ca. %1$s</string>
+    <string name="detail_ingredients">Zutaten</string>
+    <string name="detail_steps">Zubereitung</string>
+    <string name="check_all">Alle abhaken</string>
+    <string name="uncheck_all">Zurücksetzen</string>
+    <string name="ingredient_estimated_hint">Kursiv: Die Menge wurde geschätzt.</string>
+    <string name="detail_sides">Beilagen &amp; Saucen</string>
+    <string name="sides_hide">ausblenden</string>
+    <string name="sides_show">anzeigen</string>
+    <string name="sides_toggle_description">Beilagen und Saucen in jedem Rezept ein- oder ausblenden</string>
+    <string name="side_open">Rezept öffnen: %1$s</string>
+    <string name="detail_used_in">Wird verwendet in</string>
+    <string name="detail_tip">Tipp</string>
+    <string name="detail_data_notes">Hinweise zur Datenlage</string>
+
+    <!-- Aktionen -->
+    <string name="action_save_pdf">Als PDF speichern</string>
+    <string name="action_share">Teilen</string>
+    <string name="share_text">Text teilen</string>
+    <string name="share_mail">Per E-Mail senden</string>
+    <string name="share_copy">Text kopieren</string>
+    <string name="share_photo">Foto teilen</string>
+    <string name="share_pdf">PDF teilen</string>
+    <string name="share_chooser_title">Rezept teilen</string>
+    <string name="toast_copied">Rezepttext kopiert.</string>
+    <string name="toast_copy_failed">Kopieren hat nicht geklappt.</string>
+    <string name="toast_state_failed">Die Änderungen konnten nicht gespeichert werden.</string>
+    <string name="toast_pdf_saved">PDF gespeichert: %1$s</string>
+    <string name="toast_pdf_failed">Das PDF konnte nicht erstellt werden.</string>
+    <string name="toast_share_failed">Keine App auf diesem Gerät kann das teilen.</string>
+    <string name="toast_photo_failed">Das Foto konnte nicht bereitgestellt werden.</string>
+    <string name="toast_photo_shared">Foto geteilt.</string>
+    <string name="toast_pdf_shared">PDF geteilt.</string>
+
+    <!-- Die Wörter des geteilten Textes, der E-Mail und des PDF -->
+    <string name="share_text_ingredients">Zutaten:</string>
+    <string name="share_text_steps">Zubereitung:</string>
+    <string name="share_text_sides">Beilagen &amp; Saucen:</string>
+    <string name="share_text_tip">Tipp:</string>
+    <string name="share_text_photo">Foto: KI-generiert.</string>
+    <string name="share_text_link">Rezept ansehen:</string>
+    <string name="share_mail_subject">Rezept: %1$s</string>
+    <string name="pdf_tip">TIPP</string>
+    <string name="pdf_photo">Foto: KI-generiert</string>
+    <string name="pdf_ingredients">ZUTATEN</string>
+    <string name="pdf_steps">ZUBEREITUNG</string>
+    <string name="pdf_sides">BEILAGEN</string>
+    <string name="pdf_page">Seite %1$d von %2$d</string>
+
+    <plurals name="portions">
+        <item quantity="one">1 Portion</item>
+        <item quantity="other">%d Portionen</item>
+    </plurals>
+    <plurals name="list_count">
+        <item quantity="one">%1$d von %2$d Rezept</item>
+        <item quantity="other">%1$d von %2$d Rezepten</item>
+    </plurals>
+    <plurals name="card_progress">
+        <item quantity="one">%1$d von %2$d Schritt erledigt</item>
+        <item quantity="other">%1$d von %2$d Schritten erledigt</item>
+    </plurals>
+    <plurals name="ingredients_progress">
+        <item quantity="one">%1$d von %2$d Zutat erledigt</item>
+        <item quantity="other">%1$d von %2$d Zutaten erledigt</item>
+    </plurals>
+    <plurals name="steps_progress">
+        <item quantity="one">%1$d von %2$d Schritt erledigt</item>
+        <item quantity="other">%1$d von %2$d Schritten erledigt</item>
+    </plurals>
+    <plurals name="used_in_more">
+        <item quantity="one">und 1 weiteres</item>
+        <item quantity="other">und %1$d weitere</item>
+    </plurals>
+</resources>

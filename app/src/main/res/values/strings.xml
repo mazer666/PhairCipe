@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The interface strings of PhairCipe, English. The German translation lies in
+  values-de/strings.xml. Every string of the base language has a counterpart
+  there — scripts/check-strings.py compares the two files.
+-->
+<resources>
+    <string name="app_name">PhairCipe</string>
+
+    <!-- Home -->
+    <string name="home_title">Recipes</string>
+    <string name="daily_title">Recipe of the day</string>
+    <string name="daily_reroll">Roll again</string>
+    <string name="search_label">Search recipes</string>
+    <string name="search_clear">Clear the search</string>
+    <string name="collection_all">All</string>
+    <string name="region_all">All regions</string>
+    <string name="category_all">All categories</string>
+    <string name="sort_category">By category</string>
+    <string name="sort_title">By title</string>
+    <string name="tag_mode_any">Any tag</string>
+    <string name="tag_mode_all">All tags</string>
+    <string name="tag_mode_description">Switch how the selected tags work together</string>
+    <string name="filter_reset">Reset filter</string>
+    <string name="list_empty_title">No recipe matches this filter</string>
+    <string name="list_empty_action">Reset filter</string>
+    <string name="photo_of">Photo of %1$s</string>
+    <string name="photo_ai">AI-generated photo</string>
+
+    <!-- Loading and errors -->
+    <string name="loading">Loading recipes…</string>
+    <string name="load_failed">The recipes could not be loaded.</string>
+    <string name="retry">Try again</string>
+
+    <!-- Detail -->
+    <string name="back_to_list">Back to the list</string>
+    <string name="back_to_recipe">Back to %1$s</string>
+    <string name="detail_servings">Servings</string>
+    <string name="servings_minus">One serving less</string>
+    <string name="servings_plus">One serving more</string>
+    <string name="servings_reset">Default: %1$s</string>
+    <string name="servings_estimated">Number of servings estimated.</string>
+    <string name="servings_approx">approx. %1$s</string>
+    <string name="detail_ingredients">Ingredients</string>
+    <string name="detail_steps">Preparation</string>
+    <string name="check_all">Check all</string>
+    <string name="uncheck_all">Reset</string>
+    <string name="ingredient_estimated_hint">Italic: the quantity was estimated.</string>
+    <string name="detail_sides">Sides &amp; sauces</string>
+    <string name="sides_hide">hide</string>
+    <string name="sides_show">show</string>
+    <string name="sides_toggle_description">Show or hide the sides and sauces of every recipe</string>
+    <string name="side_open">Open recipe: %1$s</string>
+    <string name="detail_used_in">Used in</string>
+    <string name="detail_tip">Tip</string>
+    <string name="detail_data_notes">Notes on the data</string>
+
+    <!-- Actions -->
+    <string name="action_save_pdf">Save as PDF</string>
+    <string name="action_share">Share</string>
+    <string name="share_text">Share text</string>
+    <string name="share_mail">Send by e-mail</string>
+    <string name="share_copy">Copy text</string>
+    <string name="share_photo">Share photo</string>
+    <string name="share_pdf">Share PDF</string>
+    <string name="share_chooser_title">Share recipe</string>
+    <string name="toast_copied">Recipe text copied.</string>
+    <string name="toast_copy_failed">Copying did not work.</string>
+    <string name="toast_state_failed">The changes could not be saved.</string>
+    <string name="toast_pdf_saved">PDF saved: %1$s</string>
+    <string name="toast_pdf_failed">The PDF could not be created.</string>
+    <string name="toast_share_failed">No app on this device can share this.</string>
+    <string name="toast_photo_failed">The photo could not be prepared.</string>
+    <string name="toast_photo_shared">Photo shared.</string>
+    <string name="toast_pdf_shared">PDF shared.</string>
+
+    <!-- The words of the shared text, of the mail and of the PDF -->
+    <string name="share_text_ingredients">Ingredients:</string>
+    <string name="share_text_steps">Preparation:</string>
+    <string name="share_text_sides">Sides &amp; sauces:</string>
+    <string name="share_text_tip">Tip:</string>
+    <string name="share_text_photo">Photo: AI-generated.</string>
+    <string name="share_text_link">View recipe:</string>
+    <string name="share_mail_subject">Recipe: %1$s</string>
+    <string name="pdf_tip">TIP</string>
+    <string name="pdf_photo">Photo: AI-generated</string>
+    <string name="pdf_ingredients">INGREDIENTS</string>
+    <string name="pdf_steps">PREPARATION</string>
+    <string name="pdf_sides">SIDES</string>
+    <string name="pdf_page">Page %1$d of %2$d</string>
+
+    <plurals name="portions">
+        <item quantity="one">1 portion</item>
+        <item quantity="other">%d portions</item>
+    </plurals>
+    <plurals name="list_count">
+        <item quantity="one">%1$d of %2$d recipe</item>
+        <item quantity="other">%1$d of %2$d recipes</item>
+    </plurals>
+    <plurals name="card_progress">
+        <item quantity="one">%1$d of %2$d step done</item>
+        <item quantity="other">%1$d of %2$d steps done</item>
+    </plurals>
+    <plurals name="ingredients_progress">
+        <item quantity="one">%1$d of %2$d ingredient done</item>
+        <item quantity="other">%1$d of %2$d ingredients done</item>
+    </plurals>
+    <plurals name="steps_progress">
+        <item quantity="one">%1$d of %2$d step done</item>
+        <item quantity="other">%1$d of %2$d steps done</item>
+    </plurals>
+    <plurals name="used_in_more">
+        <item quantity="one">and 1 more</item>
+        <item quantity="other">and %1$d more</item>
+    </plurals>
+</resources>

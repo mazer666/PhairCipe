@@ -1,0 +1,15 @@
+# The components the built app may export.
+#
+# com.phaircipe.MainActivity
+#   The launcher activity of the app.
+# androidx.compose.ui.tooling.PreviewActivity
+#   Comes with the Compose preview tooling, which is a debug dependency only;
+#   it is not part of a release build.
+# androidx.profileinstaller.ProfileInstallReceiver
+#   Installs the baseline profile of the app. It is guarded by
+#   android.permission.DUMP, so only the system can reach it.
+#
+# Every other exported component fails scripts/check-apk.sh.
+com.phaircipe.MainActivity
+androidx.compose.ui.tooling.PreviewActivity
+androidx.profileinstaller.ProfileInstallReceiver

@@ -1,0 +1,9 @@
+# The permissions the built app may declare or use.
+#
+# The app itself asks for nothing. androidx.core adds the permission below to
+# every app that depends on it: it is the signature permission the library uses
+# for its own broadcast receivers that must not be exported. It grants nothing
+# to the app and nothing to another app.
+#
+# Every other permission fails scripts/check-apk.sh.
+com.phaircipe.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION

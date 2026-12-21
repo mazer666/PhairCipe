@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The launcher icon: a cooking pot with steam, white on the accent blue of the
+  app. The drawing stays inside the safe zone of the adaptive icon (the inner
+  66 dp of 108 dp).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- The body of the pot. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,52 h48 v14 a10,10 0 0 1 -10,10 h-28 a10,10 0 0 1 -10,-10 z" />
+    <!-- The two handles. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,56 h6 v5 h-6 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,56 h6 v5 h-6 z" />
+    <!-- The lid and its knob. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,46 h44 a2,2 0 0 1 2,2 v2 h-48 v-2 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,40 h6 a2,2 0 0 1 2,2 v4 h-10 v-4 a2,2 0 0 1 2,-2 z" />
+    <!-- The steam. -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M42,34 q-4,-5 0,-10 M54,32 q-4,-5 0,-10 M66,34 q-4,-5 0,-10" />
+</vector>
